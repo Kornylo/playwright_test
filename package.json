@@ -1,0 +1,44 @@
+{
+  "name": "playwright_test",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test -g '@smoke'",
+    "test:regression": "playwright test -g '@regression'",
+    "pw:install": "playwright install --with-deps",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier . --write"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kornylo/playwright_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kornylo/playwright_test/issues"
+  },
+  "homepage": "https://github.com/Kornylo/playwright_test#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.26.0",
+    "@typescript-eslint/parser": "^8.26.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.21.0",
+    "@eslint/js": "^9.21.0",
+    "globals": "^15.15.0",
+    "eslint-config-prettier": "^10.0.2",
+    "eslint-plugin-playwright": "^2.2.2",
+    "prettier": "^3.5.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.26.0",
+    "@reportportal/agent-js-playwright": "^5.4.0"
+  }
+}
