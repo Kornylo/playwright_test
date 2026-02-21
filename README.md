@@ -2,7 +2,7 @@
 
 Playwright + TypeScript automation framework starter for **https://www.saucedemo.com**.
 
-This repo demonstrates a pragmatic “senior automation” setup:
+This repo demonstrates a pragmatic setup:
 - Page Object Model (POM)
 - fixtures-based dependency injection
 - test-data layer
